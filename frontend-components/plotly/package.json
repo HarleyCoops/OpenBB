@@ -19,7 +19,7 @@
     "react-dom": "^18.0.0",
     "react-plotly.js": "^2.6.0",
     "rollup": ">=4.60.4",
-    "esbuild": ">=0.25.0"
+    "esbuild": ">=0.28.1"
   },
   "devDependencies": {
     "@types/dom-to-image": "^2.6.4",
